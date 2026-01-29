@@ -2,6 +2,8 @@
 
 A modern implementation of the classic Snake game built with Next.js, TypeScript, and HTML5 Canvas.
 
+![Snake Game Screenshot](game.png)
+
 ## Features
 
 - **Classic Gameplay**: Control the snake to eat food and grow longer
